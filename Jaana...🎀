@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Heartfelt Apology</title>
+    <style>
+        /*
+        The CSS is embedded here. It controls the look and feel of the page.
+        */
+        body {
+            /* 1. Hot Pink Theme */
+            background-color: #FF69B4; /* A bright, hot pink color */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center; /* Center content horizontally */
+            align-items: center; /* Center content vertically */
+            min-height: 100vh; /* Ensure the body takes up the full screen height */
+            text-align: center;
+            
+            /* 2. White Hearts in Background */
+            /* This is a simple way to create a repeating heart pattern */
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.1) 0px,
+                rgba(255, 255, 255, 0.1) 1px,
+                transparent 1px,
+                transparent 30px
+            ), 
+            url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='white' opacity='0.5' d='M50,90 L40,80 L50,70 L60,80 Z M50,60 C50,40 20,40 20,60 C20,70 50,90 50,90 Z M50,60 C50,40 80,40 80,60 C80,70 50,90 50,90 Z'/%3E%3C/svg%3E");
+            background-size: 50px, 100px 100px;
+            background-repeat: repeat;
+        }
+
+        .message-container {
+            /* A box to hold the message and make it stand out */
+            background-color: rgba(255, 255, 255, 0.85); /* Slightly transparent white */
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            max-width: 90%;
+        }
+
+        h1 {
+            /* 3. Beautiful Calligraphy Written */
+            /* Using a Google Font that looks like calligraphy/handwriting */
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em; /* Very large text */
+            color: #C71585; /* A deep pink for contrast */
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .emoji {
+            font-size: 1.5em;
+            margin-left: 10px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="message-container">
+        <h1>
+            Sorry Jaana....I'll never do this again....<br>
+            and I love you soo much.....
+            <span class="emoji">💌🎀</span>
+        </h1>
+    </div>
+
+</body>
+</html>
